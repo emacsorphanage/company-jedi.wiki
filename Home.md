@@ -31,8 +31,6 @@ jedi:show-setup  provides jedi setup information
 2) install requirements for jedi-core according to https://github.com/tkf/emacs-jedi/wiki
 3) configure .emacs:
 ```elisp
-(require 'jedi-core)
-(require 'company-mode)
 (add-hook 'python-mode-hook 'jedi:setup)
 (add-hook 'python-mode-hook 'company-mode)
 
