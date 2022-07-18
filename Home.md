@@ -37,7 +37,7 @@ jedi:show-setup  provides jedi setup information
 (add-hook 'python-mode-hook 'company-mode)
 
 (with-eval-after-load 'jedi-core
-  (setq jedi:environment-virtualenv (list (expand-file-name "/home/u/.local/lib/python3.10/site-packages")))
+  (setq jedi:environment-virtualenv (list (expand-file-name "/home/user/.local/lib/python3.10/site-packages")))
 
   (setq jedi:complete-on-dot t)
   (setq jedi:use-shortcuts t)
